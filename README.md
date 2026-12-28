@@ -24,7 +24,7 @@
 
 ### 🚀 About Me
 
-- 🎯 Software Engineer with **4+ years** of experience building scalable web applications in **Vue.js**, **Nuxt.js**, **React.js**, **Next.js**, and **TypeScript** across healthcare, CRM, and construction/operations platforms
+- 🎯 Software Engineer with **4+ years** of experience building scalable web applications in **Vue.js**, **Nuxt.js**, **React.js**, **Next.js**, and **TypeScript** across healthcare, CRM, and organizational readiness platforms
 - 💼 Currently working as a **Software Engineer at ZAPTA Technologies (Pvt.) Limited**, owning architecture decisions, code quality, and release readiness
 - 🎨 Focused on **performance, reusable UI architecture, and clean component design**—treating performance issues as architecture problems first
 - 🌐 Based in **Lahore, Pakistan**
